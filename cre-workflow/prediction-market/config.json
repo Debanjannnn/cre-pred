@@ -1,0 +1,10 @@
+{
+  "geminiModel": "gemini-2.5-flash",
+  "evms": [
+    {
+      "factoryAddress": "0xf0e8d6fE93C8515272e3E22C831cF9553aD62332",
+      "chainSelectorName": "arc-testnet",
+      "gasLimit": "1000000"
+    }
+  ]
+}
